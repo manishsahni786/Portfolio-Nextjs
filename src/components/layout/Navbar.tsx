@@ -33,7 +33,7 @@ export default function Navbar() {
             <button onClick={() => scrollTo('#home')} className="text-white font-bold text-xl tracking-tight">
               <span className="text-primary">{LOGO.prefix}</span>{LOGO.tag}<span className="text-primary">{LOGO.suffix}</span>
             </button>
-            <div className="hidden md:flex items-center gap-1">
+            <div className="hidden lg:flex items-center gap-1">
               {NAV_LINKS.map((link) => (
                 <button key={link.href} onClick={() => scrollTo(link.href)}
                   className={cn('relative px-3 py-2 text-sm rounded-lg transition-colors',
@@ -47,7 +47,7 @@ export default function Navbar() {
                 </button>
               ))}
             </div>
-            <button onClick={() => setMobileOpen(!mobileOpen)} className="md:hidden p-2 text-zinc-400 hover:text-white transition-colors" aria-label="Toggle menu">
+            <button onClick={() => setMobileOpen(!mobileOpen)} className="lg:hidden p-2 text-zinc-400 hover:text-white transition-colors" aria-label="Toggle menu">
               {mobileOpen ? <X size={22} /> : <Menu size={22} />}
             </button>
           </div>
@@ -57,7 +57,7 @@ export default function Navbar() {
       <AnimatePresence>
         {mobileOpen && (
           <motion.div initial={{ opacity: 0, x: '100%' }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: '100%' }}
-            transition={{ type: 'spring', damping: 25, stiffness: 300 }} className="fixed inset-0 z-40 bg-black/95 backdrop-blur-xl md:hidden">
+            transition={{ type: 'spring', damping: 25, stiffness: 300 }} className="fixed inset-0 z-40 bg-black/95 backdrop-blur-xl lg:hidden">
             <div className="flex flex-col items-center justify-center h-full gap-6">
               {NAV_LINKS.map((link, i) => (
                 <motion.button key={link.href} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}

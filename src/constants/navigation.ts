@@ -4,6 +4,7 @@ export const SECTION_IDS = [
   'skills',
   'experience',
   'projects',
+  'achievements',
   'education',
   'contact',
 ] as const
@@ -16,6 +17,7 @@ export const NAV_LINKS = [
   { href: '#skills', label: 'Skills' },
   { href: '#experience', label: 'Experience' },
   { href: '#projects', label: 'Projects' },
+  { href: '#achievements', label: 'Achievements' },
   { href: '#education', label: 'Education' },
   { href: '#contact', label: 'Contact' },
 ] as const

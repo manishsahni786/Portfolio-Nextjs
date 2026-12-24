@@ -2,7 +2,7 @@
 import SectionHeading from '@/components/ui/SectionHeading'
 import SkillCard from '@/components/ui/SkillCard'
 import { skills } from '@/data/skills'
-import { Server, Database, Monitor, Container, Brain } from 'lucide-react'
+import { Server, Database, Monitor, Container, Brain, Languages, Plug, Cpu } from 'lucide-react'
 import { SKILLS } from '@/constants'
 
 const categoryIcons: Record<string, React.ReactNode> = {
@@ -11,6 +11,9 @@ const categoryIcons: Record<string, React.ReactNode> = {
   frontend: <Monitor size={22} />,
   devops: <Container size={22} />,
   ai: <Brain size={22} />,
+  languages: <Languages size={22} />,
+  integrations: <Plug size={22} />,
+  aiInfra: <Cpu size={22} />,
 }
 
 export default function SkillsSection() {

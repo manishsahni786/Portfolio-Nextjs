@@ -4,6 +4,9 @@ export const SKILL_CATEGORY_COLORS: Record<string, string> = {
   frontend: 'from-purple-500/20 to-purple-600/10 border-purple-500/30',
   devops: 'from-yellow-500/20 to-yellow-600/10 border-yellow-500/30',
   ai: 'from-pink-500/20 to-pink-600/10 border-pink-500/30',
+  languages: 'from-cyan-500/20 to-cyan-600/10 border-cyan-500/30',
+  integrations: 'from-teal-500/20 to-teal-600/10 border-teal-500/30',
+  aiInfra: 'from-rose-500/20 to-rose-600/10 border-rose-500/30',
 } as const
 
 export const SKILL_BAR_COLORS: Record<string, string> = {
@@ -12,6 +15,9 @@ export const SKILL_BAR_COLORS: Record<string, string> = {
   frontend: 'bg-purple-500',
   devops: 'bg-yellow-500',
   ai: 'bg-pink-500',
+  languages: 'bg-cyan-500',
+  integrations: 'bg-teal-500',
+  aiInfra: 'bg-rose-500',
 } as const
 
 export const PROJECT_CATEGORY_COLORS: Record<string, string> = {
@@ -36,4 +42,9 @@ export const ICON_MAP = {
   FileDown: 'FileDown',
   Send: 'Send',
   Loader2: 'Loader2',
+  Phone: 'Phone',
+  Languages: 'Languages',
+  Plug: 'Plug',
+  Award: 'Award',
+  Rocket: 'Rocket',
 } as const

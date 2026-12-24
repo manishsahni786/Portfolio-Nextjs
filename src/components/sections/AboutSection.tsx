@@ -20,16 +20,16 @@ const highlight = (text: string, terms: string[]) => {
 
 const aboutParagraphs = [
   {
-    text: 'Full Stack Developer with experience designing and developing scalable web applications using the MERN Stack (MongoDB, Express.js, React.js, Node.js) and TypeScript. Skilled in building responsive UIs, developing secure REST APIs, and managing databases including MongoDB and PostgreSQL.',
-    highlights: ['MERN Stack', 'MongoDB', 'Express.js', 'React.js', 'Node.js', 'TypeScript'],
+    text: 'Full Stack / AI Application Developer with 1.8 years of experience designing and developing scalable web applications using the MERN Stack (MongoDB, Express.js, React.js, Node.js), TypeScript, and PostgreSQL. Skilled in building responsive UIs, secure REST APIs, and database-driven applications.',
+    highlights: ['MERN Stack', 'MongoDB', 'Express.js', 'React.js', 'Node.js', 'TypeScript', 'PostgreSQL'],
   },
   {
-    text: 'Experienced in building full-stack desktop applications with Electron and React.js, integrating payment gateways (Stripe, Razorpay), and implementing enterprise-grade authentication systems including OAuth 2.0, Microsoft SSO, and Azure AD.',
-    highlights: ['Electron', 'React.js', 'Stripe', 'Razorpay'],
+    text: 'Experienced in delivering an AI-powered automation agent that integrates local vision-language models through the Model Context Protocol (MCP), combining agentic workflows, tool calling, structured JSON output, and GPU-constrained inference optimization, alongside enterprise authentication (JWT, Microsoft SSO, RBAC), Redis caching, Docker, Nginx, CI/CD, and AWS.',
+    highlights: ['MCP', 'JWT', 'Microsoft SSO', 'RBAC', 'Redis', 'Docker', 'Nginx', 'CI/CD', 'AWS'],
   },
   {
-    text: 'Passionate about technical problem-solving and creating high-performance full-stack applications with a focus on scalable architecture, modern frontend practices, and developer experience.',
-    highlights: [],
+    text: 'Strong foundation in Generative AI, LLMs, prompt engineering, and AI application integration, with a focus on shipping AI features into production Node.js applications, scalable architecture, performance optimization, and enterprise integrations.',
+    highlights: ['Generative AI', 'LLMs', 'prompt engineering', 'Node.js'],
   },
 ]
 

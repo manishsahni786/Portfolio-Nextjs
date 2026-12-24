@@ -13,7 +13,7 @@ export default function EducationSection() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6">
         <SectionHeading
           title="Education"
-          subtitle="My academic background and coursework."
+          subtitle={EDUCATION.subtitle}
         />
 
         <div className="space-y-6">
@@ -28,9 +28,14 @@ export default function EducationSection() {
                     <GraduationCap size={22} />
                   </div>
                   <div className="flex-1">
-                    <h3 className="text-white font-semibold text-lg">{edu.degree}</h3>
+                    <h3 className="text-white font-semibold text-lg">
+                      {edu.degree}
+                      {edu.score ? ` — ${edu.score}` : ''}
+                    </h3>
                     <p className="text-primary font-medium">{edu.institution}</p>
-                    <p className="text-zinc-500 text-sm mt-1">{edu.year}</p>
+                    <p className="text-zinc-500 text-sm mt-1">
+                      {[edu.location, edu.year].filter(Boolean).join(' · ')}
+                    </p>
                     {edu.coursework.length > 0 && (
                       <div className="mt-4">
                         <div className="flex items-center gap-2 text-zinc-400 text-sm mb-2">

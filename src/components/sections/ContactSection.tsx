@@ -1,7 +1,7 @@
 'use client'
 import { useState, FormEvent } from 'react'
 import { motion } from 'framer-motion'
-import { Send, Mail, Github, Linkedin, Loader2 } from 'lucide-react'
+import { Send, Mail, Github, Linkedin, Phone, Loader2 } from 'lucide-react'
 import SectionHeading from '@/components/ui/SectionHeading'
 import ScrollReveal from '@/components/ui/ScrollReveal'
 import GlowButton from '@/components/ui/GlowButton'
@@ -10,6 +10,7 @@ import { cn } from '@/lib/utils'
 
 const contactIcons: Record<string, React.ReactNode> = {
   Mail: <Mail size={18} />,
+  Phone: <Phone size={18} />,
   Github: <Github size={18} />,
   Linkedin: <Linkedin size={18} />,
 }

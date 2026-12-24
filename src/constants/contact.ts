@@ -12,6 +12,12 @@ export const CONTACT = {
       href: `mailto:${SITE.email}`,
     },
     {
+      icon: 'Phone',
+      label: 'Phone',
+      value: '985-588-7694',
+      href: 'tel:9855887694',
+    },
+    {
       icon: 'Github',
       label: 'GitHub',
       value: 'manishsahni786',

@@ -25,7 +25,10 @@ export default function ExperienceCard({ experience, index }: ExperienceCardProp
             </div>
             <div className="flex-1">
               <h3 className="text-white font-semibold text-lg">{experience.role}</h3>
-              <p className="text-primary font-medium">{experience.company}</p>
+              <p className="text-primary font-medium">
+                {experience.company}
+                {experience.location ? ` · ${experience.location}` : ''}
+              </p>
             </div>
             <div className="flex items-center gap-1.5 text-zinc-400 text-sm">
               <Calendar size={14} />

@@ -1,13 +1,22 @@
 export interface Skill {
   name: string
   level: number
-  category: 'backend' | 'database' | 'frontend' | 'devops' | 'ai'
+  category:
+    | 'backend'
+    | 'database'
+    | 'frontend'
+    | 'devops'
+    | 'ai'
+    | 'languages'
+    | 'integrations'
+    | 'aiInfra'
 }
 
 export interface Experience {
   company: string
   role: string
   duration: string
+  location?: string
   achievements: string[]
   tech: string[]
   logo?: string
@@ -28,5 +37,15 @@ export interface Education {
   degree: string
   institution: string
   year: string
+  score?: string
+  location?: string
   coursework: string[]
+}
+
+export interface Achievement {
+  title: string
+  organization: string
+  description: string
+  icon: 'Award' | 'Code2' | 'Rocket'
+  tags?: string[]
 }
