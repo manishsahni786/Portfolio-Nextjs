@@ -26,18 +26,18 @@ export default function GlowButton({
   disabled,
 }: GlowButtonProps) {
   const baseClasses = cn(
-    'inline-flex items-center gap-2 px-6 py-3 rounded-lg font-medium text-sm transition-all duration-300 cursor-pointer',
+    'inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-medium text-sm transition-all duration-300 cursor-pointer focus-ring select-none',
     variant === 'primary' &&
-      'bg-primary text-white shadow-glow hover:shadow-glow-lg hover:bg-primary-dark',
+      'bg-gradient-to-r from-blue-600 via-blue-500 to-indigo-500 text-white border border-blue-400/30 shadow-glow hover:shadow-glow-lg',
     variant === 'outline' &&
-      'border border-primary/50 text-primary hover:bg-primary/10 hover:border-primary hover:shadow-glow',
-    disabled && 'opacity-50 cursor-not-allowed',
+      'border border-blue-400/30 bg-blue-500/[0.06] text-blue-100 hover:bg-blue-500/15 hover:border-cyan-400/50 hover:text-white hover:shadow-glow backdrop-blur-sm',
+    disabled && 'opacity-50 cursor-not-allowed pointer-events-none',
     className
   )
 
   const motionProps = {
-    whileHover: disabled ? {} : { scale: 1.05 },
-    whileTap: disabled ? {} : { scale: 0.97 },
+    whileHover: disabled ? {} : { y: -2, scale: 1.02 },
+    whileTap: disabled ? {} : { scale: 0.98 },
   }
 
   if (href) {
@@ -47,6 +47,7 @@ export default function GlowButton({
         target={download ? undefined : '_blank'}
         rel={download ? undefined : 'noopener noreferrer'}
         download={download}
+        aria-disabled={disabled || undefined}
         className={baseClasses}
         {...motionProps}
       >

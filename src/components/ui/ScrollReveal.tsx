@@ -1,6 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
+import { usePrefersReducedMotion as useReducedMotion } from '@/hooks/useUniverseControls'
 import { ReactNode } from 'react'
 
 interface ScrollRevealProps {
@@ -11,18 +12,20 @@ interface ScrollRevealProps {
 }
 
 export default function ScrollReveal({ children, delay = 0, direction = 'up', className }: ScrollRevealProps) {
+  const prefersReducedMotion = useReducedMotion()
+
   const directionMap = {
-    up: { y: 40 },
-    left: { x: -40 },
-    right: { x: 40 },
+    up: { y: 24 },
+    left: { x: -16 },
+    right: { x: 16 },
   }
 
   return (
     <motion.div
-      initial={{ opacity: 0, ...directionMap[direction] }}
+      initial={prefersReducedMotion ? false : { opacity: 0, ...directionMap[direction] }}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
-      transition={{ duration: 0.6, delay }}
-      viewport={{ once: true, margin: '-100px' }}
+      transition={{ duration: 0.55, delay: prefersReducedMotion ? 0 : delay, ease: 'easeOut' }}
+      viewport={{ once: true, margin: '-60px' }}
       className={className}
     >
       {children}

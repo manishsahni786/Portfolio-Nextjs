@@ -16,8 +16,8 @@ export default function SkillCard({ category, skills, icon, index }: SkillCardPr
   return (
     <ScrollReveal delay={index * 0.1}>
       <motion.div
-        className={`rounded-xl p-6 bg-gradient-to-br ${SKILL_CATEGORY_COLORS[category] || 'from-white/5 to-white/5'} border backdrop-blur-sm h-full`}
-        whileHover={{ y: -5, boxShadow: '0 0 30px rgba(249,115,22,0.15)' }}
+        className={`rounded-xl p-6 bg-gradient-to-br ${SKILL_CATEGORY_COLORS[category] || 'from-blue-500/10 to-blue-600/5 border-blue-400/20'} border backdrop-blur-sm h-full`}
+        whileHover={{ y: -5, boxShadow: '0 0 30px rgba(59,130,246,0.18)' }}
         transition={{ duration: 0.3 }}
       >
         <div className="flex items-center gap-3 mb-5">

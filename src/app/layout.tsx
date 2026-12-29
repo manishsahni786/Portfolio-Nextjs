@@ -3,6 +3,7 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import AnimatedBackground from "@/components/ui/AnimatedBackground";
 import { SITE, SEO, PERSON_SCHEMA } from "@/constants";
 
 const inter = Inter({ variable: "--font-sans", subsets: ["latin"] });
@@ -33,9 +34,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable} h-full antialiased dark`}>
-      <body className="min-h-full bg-surface text-white font-sans">
+      <body className="min-h-full bg-surface text-slate-200 font-sans">
+        <AnimatedBackground />
         <Navbar />
-        <main>{children}</main>
+        <main className="relative z-10">{children}</main>
         <Footer />
         <script type="application/ld+json" dangerouslySetInnerHTML={{
           __html: JSON.stringify(PERSON_SCHEMA),

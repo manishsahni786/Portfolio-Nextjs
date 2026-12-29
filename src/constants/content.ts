@@ -26,7 +26,7 @@ export const ABOUT = {
 } as const
 
 export const SKILLS = {
-  subtitle: 'The languages, frameworks, AI stack, and infrastructure I use to build production-ready applications.',
+  subtitle: 'An interactive constellation of the languages, frameworks, AI stack, and infrastructure I use to build production-ready applications.',
   categories: [
     { key: 'backend', label: 'Backend' },
     { key: 'frontend', label: 'Frontend' },
